@@ -1,0 +1,1 @@
+{'C:\\Users\\VICTUS\\.spyder-py3\\temp.py': 'C:\\Users\\VICTUS\\.spyder-py3\\autosave\\temp.py'}
